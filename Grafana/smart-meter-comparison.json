@@ -1,0 +1,4071 @@
+{
+  "apiVersion": "dashboard.grafana.app/v2",
+  "kind": "Dashboard",
+  "metadata": {
+    "name": "ad8h8qx"
+  },
+  "spec": {
+    "annotations": [
+      {
+        "kind": "AnnotationQuery",
+        "spec": {
+          "builtIn": true,
+          "enable": true,
+          "hide": true,
+          "iconColor": "rgba(0, 211, 255, 1)",
+          "name": "Annotations & Alerts",
+          "query": {
+            "datasource": {
+              "name": "-- Grafana --"
+            },
+            "group": "grafana",
+            "kind": "DataQuery",
+            "spec": {},
+            "version": "v0"
+          }
+        }
+      }
+    ],
+    "cursorSync": "Off",
+    "editable": true,
+    "elements": {
+      "panel-1": {
+        "kind": "Panel",
+        "spec": {
+          "data": {
+            "kind": "QueryGroup",
+            "spec": {
+              "queries": [
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER001",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER001/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "A"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER002",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER002/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "B"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER003",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER003/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "C"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER004",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER004/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "D"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER005",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER005/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "E"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER006",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER006/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "F"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER007",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER007/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "G"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER008",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER008/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "H"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER009",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER009/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "I"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER010",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER010/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "J"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER011",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER011/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "K"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER012",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER012/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "L"
+                  }
+                }
+              ],
+              "queryOptions": {},
+              "transformations": []
+            }
+          },
+          "description": "",
+          "id": 1,
+          "links": [],
+          "title": "All Smart Meters - Electricity Consumption",
+          "vizConfig": {
+            "group": "timeseries",
+            "kind": "VizConfig",
+            "spec": {
+              "fieldConfig": {
+                "defaults": {
+                  "color": {
+                    "mode": "palette-classic"
+                  },
+                  "custom": {
+                    "axisBorderShow": false,
+                    "axisCenteredZero": false,
+                    "axisColorMode": "text",
+                    "axisLabel": "",
+                    "axisPlacement": "auto",
+                    "barAlignment": 0,
+                    "barWidthFactor": 0.6,
+                    "drawStyle": "line",
+                    "fillOpacity": 0,
+                    "gradientMode": "none",
+                    "hideFrom": {
+                      "legend": false,
+                      "tooltip": false,
+                      "viz": false
+                    },
+                    "insertNulls": false,
+                    "lineInterpolation": "linear",
+                    "lineWidth": 1,
+                    "pointSize": 5,
+                    "scaleDistribution": {
+                      "type": "linear"
+                    },
+                    "showPoints": "auto",
+                    "showValues": false,
+                    "spanNulls": false,
+                    "stacking": {
+                      "group": "A",
+                      "mode": "none"
+                    },
+                    "thresholdsStyle": {
+                      "mode": "off"
+                    }
+                  },
+                  "thresholds": {
+                    "mode": "absolute",
+                    "steps": [
+                      {
+                        "color": "green",
+                        "value": 0
+                      },
+                      {
+                        "color": "red",
+                        "value": 80
+                      }
+                    ]
+                  },
+                  "unit": "kwatth"
+                },
+                "overrides": []
+              },
+              "options": {
+                "legend": {
+                  "calcs": [],
+                  "displayMode": "list",
+                  "placement": "bottom",
+                  "showLegend": true
+                },
+                "tooltip": {
+                  "hideZeros": false,
+                  "mode": "single",
+                  "sort": "none"
+                }
+              }
+            },
+            "version": "13.3.1"
+          }
+        }
+      },
+      "panel-2": {
+        "kind": "Panel",
+        "spec": {
+          "data": {
+            "kind": "QueryGroup",
+            "spec": {
+              "queries": [
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "units",
+                            "text": "METER001",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "table",
+                        "global_query_id": "",
+                        "parser": "backend",
+                        "root_selector": "response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER001/bill",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "A"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "units",
+                            "text": "METER002",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "table",
+                        "global_query_id": "",
+                        "parser": "backend",
+                        "root_selector": "response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER002/bill",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "B"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "units",
+                            "text": "METER003",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "table",
+                        "global_query_id": "",
+                        "parser": "backend",
+                        "root_selector": "response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER003/bill",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "C"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "units",
+                            "text": "METER004",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "table",
+                        "global_query_id": "",
+                        "parser": "backend",
+                        "root_selector": "response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER004/bill",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "D"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "units",
+                            "text": "METER005",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "table",
+                        "global_query_id": "",
+                        "parser": "backend",
+                        "root_selector": "response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER005/bill",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "E"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "units",
+                            "text": "METER006",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "table",
+                        "global_query_id": "",
+                        "parser": "backend",
+                        "root_selector": "response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER006/bill",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "F"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "units",
+                            "text": "METER007",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "table",
+                        "global_query_id": "",
+                        "parser": "backend",
+                        "root_selector": "response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER007/bill",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "G"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "units",
+                            "text": "METER008",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "table",
+                        "global_query_id": "",
+                        "parser": "backend",
+                        "root_selector": "response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER008/bill",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "H"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "units",
+                            "text": "METER009",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "table",
+                        "global_query_id": "",
+                        "parser": "backend",
+                        "root_selector": "response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER009/bill",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "I"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "units",
+                            "text": "METER010",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "table",
+                        "global_query_id": "",
+                        "parser": "backend",
+                        "root_selector": "response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER010/bill",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "J"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "units",
+                            "text": "METER011",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "table",
+                        "global_query_id": "",
+                        "parser": "backend",
+                        "root_selector": "response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER011/bill",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "K"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "units",
+                            "text": "METER012",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "table",
+                        "global_query_id": "",
+                        "parser": "backend",
+                        "root_selector": "response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER012/bill",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "L"
+                  }
+                }
+              ],
+              "queryOptions": {},
+              "transformations": [
+                {
+                  "group": "reduce",
+                  "kind": "Transformation",
+                  "spec": {
+                    "id": "reduce",
+                    "options": {
+                      "includeTimeField": false,
+                      "mode": "seriesToRows",
+                      "reducers": [
+                        "lastNotNull"
+                      ]
+                    }
+                  }
+                },
+                {
+                  "group": "organize",
+                  "kind": "Transformation",
+                  "spec": {
+                    "id": "organize",
+                    "options": {
+                      "renameByName": {
+                        "Field": "Meter",
+                        "Last *": "Units Billed"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "description": "",
+          "id": 2,
+          "links": [],
+          "title": "Total Billed Consumption per Meter",
+          "vizConfig": {
+            "group": "barchart",
+            "kind": "VizConfig",
+            "spec": {
+              "fieldConfig": {
+                "defaults": {
+                  "color": {
+                    "mode": "palette-classic"
+                  },
+                  "custom": {
+                    "fillOpacity": 85
+                  },
+                  "decimals": 2,
+                  "unit": "kwatth"
+                },
+                "overrides": []
+              },
+              "options": {
+                "barWidth": 0.8,
+                "legend": {
+                  "calcs": [],
+                  "displayMode": "list",
+                  "placement": "bottom",
+                  "showLegend": false
+                },
+                "orientation": "vertical",
+                "showValue": "auto",
+                "tooltip": {
+                  "mode": "single",
+                  "sort": "none"
+                },
+                "xField": "Meter",
+                "xTickLabelRotation": -45
+              }
+            },
+            "version": "13.3.1"
+          }
+        }
+      },
+      "panel-3": {
+        "kind": "Panel",
+        "spec": {
+          "data": {
+            "kind": "QueryGroup",
+            "spec": {
+              "queries": [
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "units",
+                            "text": "METER001",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "table",
+                        "global_query_id": "",
+                        "parser": "backend",
+                        "root_selector": "response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER001/bill",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "A"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "units",
+                            "text": "METER002",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "table",
+                        "global_query_id": "",
+                        "parser": "backend",
+                        "root_selector": "response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER002/bill",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "B"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "units",
+                            "text": "METER003",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "table",
+                        "global_query_id": "",
+                        "parser": "backend",
+                        "root_selector": "response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER003/bill",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "C"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "units",
+                            "text": "METER004",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "table",
+                        "global_query_id": "",
+                        "parser": "backend",
+                        "root_selector": "response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER004/bill",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "D"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "units",
+                            "text": "METER005",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "table",
+                        "global_query_id": "",
+                        "parser": "backend",
+                        "root_selector": "response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER005/bill",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "E"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "units",
+                            "text": "METER006",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "table",
+                        "global_query_id": "",
+                        "parser": "backend",
+                        "root_selector": "response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER006/bill",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "F"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "units",
+                            "text": "METER007",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "table",
+                        "global_query_id": "",
+                        "parser": "backend",
+                        "root_selector": "response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER007/bill",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "G"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "units",
+                            "text": "METER008",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "table",
+                        "global_query_id": "",
+                        "parser": "backend",
+                        "root_selector": "response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER008/bill",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "H"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "units",
+                            "text": "METER009",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "table",
+                        "global_query_id": "",
+                        "parser": "backend",
+                        "root_selector": "response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER009/bill",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "I"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "units",
+                            "text": "METER010",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "table",
+                        "global_query_id": "",
+                        "parser": "backend",
+                        "root_selector": "response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER010/bill",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "J"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "units",
+                            "text": "METER011",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "table",
+                        "global_query_id": "",
+                        "parser": "backend",
+                        "root_selector": "response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER011/bill",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "K"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "units",
+                            "text": "METER012",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "table",
+                        "global_query_id": "",
+                        "parser": "backend",
+                        "root_selector": "response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER012/bill",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "L"
+                  }
+                }
+              ],
+              "queryOptions": {},
+              "transformations": []
+            }
+          },
+          "description": "",
+          "id": 3,
+          "links": [],
+          "title": "Share of Total Billed Consumption",
+          "vizConfig": {
+            "group": "piechart",
+            "kind": "VizConfig",
+            "spec": {
+              "fieldConfig": {
+                "defaults": {
+                  "color": {
+                    "mode": "palette-classic"
+                  },
+                  "decimals": 3,
+                  "unit": "kwatth"
+                },
+                "overrides": []
+              },
+              "options": {
+                "displayLabels": [
+                  "percent"
+                ],
+                "legend": {
+                  "displayMode": "table",
+                  "placement": "right",
+                  "showLegend": true,
+                  "values": [
+                    "percent",
+                    "value"
+                  ]
+                },
+                "pieType": "donut",
+                "reduceOptions": {
+                  "calcs": [
+                    "lastNotNull"
+                  ],
+                  "fields": "",
+                  "values": false
+                },
+                "tooltip": {
+                  "mode": "single",
+                  "sort": "none"
+                }
+              }
+            },
+            "version": "13.3.1"
+          }
+        }
+      },
+      "panel-4": {
+        "kind": "Panel",
+        "spec": {
+          "data": {
+            "kind": "QueryGroup",
+            "spec": {
+              "queries": [
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER001",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER001/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "A"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER002",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER002/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "B"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER003",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER003/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "C"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER004",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER004/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "D"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER005",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER005/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "E"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER006",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER006/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "F"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER007",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER007/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "G"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER008",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER008/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "H"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER009",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER009/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "I"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER010",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER010/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "J"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER011",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER011/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "K"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER012",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER012/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "L"
+                  }
+                }
+              ],
+              "queryOptions": {},
+              "transformations": [
+                {
+                  "group": "reduce",
+                  "kind": "Transformation",
+                  "spec": {
+                    "id": "reduce",
+                    "options": {
+                      "includeTimeField": false,
+                      "mode": "seriesToRows",
+                      "reducers": [
+                        "min",
+                        "mean",
+                        "max",
+                        "lastNotNull",
+                        "sum"
+                      ]
+                    }
+                  }
+                },
+                {
+                  "group": "organize",
+                  "kind": "Transformation",
+                  "spec": {
+                    "id": "organize",
+                    "options": {
+                      "renameByName": {
+                        "Field": "Meter",
+                        "Last *": "Latest",
+                        "Max": "Peak",
+                        "Mean": "Average",
+                        "Min": "Min",
+                        "Total": "Total"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "description": "",
+          "id": 4,
+          "links": [],
+          "title": "Meter Summary",
+          "vizConfig": {
+            "group": "table",
+            "kind": "VizConfig",
+            "spec": {
+              "fieldConfig": {
+                "defaults": {
+                  "custom": {
+                    "align": "auto",
+                    "cellOptions": {
+                      "type": "auto"
+                    }
+                  },
+                  "decimals": 3,
+                  "unit": "kwatth"
+                },
+                "overrides": [
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "Meter"
+                    },
+                    "properties": [
+                      {
+                        "id": "unit",
+                        "value": "none"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "options": {
+                "cellHeight": "sm",
+                "showHeader": true,
+                "sortBy": [
+                  {
+                    "desc": true,
+                    "displayName": "Total"
+                  }
+                ]
+              }
+            },
+            "version": "13.3.1"
+          }
+        }
+      },
+      "panel-6": {
+        "kind": "Panel",
+        "spec": {
+          "data": {
+            "kind": "QueryGroup",
+            "spec": {
+              "queries": [
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER001",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER001/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "A"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER002",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER002/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "B"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER003",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER003/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "C"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER004",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER004/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "D"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER005",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER005/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "E"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER006",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER006/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "F"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER007",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER007/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "G"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER008",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER008/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "H"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER009",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER009/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "I"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER010",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER010/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "J"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER011",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER011/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "K"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER012",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER012/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "L"
+                  }
+                }
+              ],
+              "queryOptions": {},
+              "transformations": [
+                {
+                  "group": "reduce",
+                  "kind": "Transformation",
+                  "spec": {
+                    "id": "reduce",
+                    "options": {
+                      "includeTimeField": false,
+                      "mode": "seriesToRows",
+                      "reducers": [
+                        "mean",
+                        "max"
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "description": "",
+          "id": 6,
+          "links": [],
+          "title": "Average vs Peak Reading",
+          "vizConfig": {
+            "group": "barchart",
+            "kind": "VizConfig",
+            "spec": {
+              "fieldConfig": {
+                "defaults": {
+                  "color": {
+                    "mode": "palette-classic"
+                  },
+                  "custom": {
+                    "fillOpacity": 85
+                  },
+                  "decimals": 3,
+                  "unit": "kwatth"
+                },
+                "overrides": []
+              },
+              "options": {
+                "barWidth": 0.8,
+                "groupWidth": 0.75,
+                "legend": {
+                  "calcs": [],
+                  "displayMode": "list",
+                  "placement": "bottom",
+                  "showLegend": true
+                },
+                "showValue": "never",
+                "tooltip": {
+                  "mode": "multi",
+                  "sort": "none"
+                },
+                "xTickLabelRotation": -45
+              }
+            },
+            "version": "13.3.1"
+          }
+        }
+      },
+      "panel-7": {
+        "kind": "Panel",
+        "spec": {
+          "data": {
+            "kind": "QueryGroup",
+            "spec": {
+              "queries": [
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER001",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER001/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "A"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER002",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER002/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "B"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER003",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER003/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "C"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER004",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER004/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "D"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER005",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER005/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "E"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER006",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER006/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "F"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER007",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER007/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "G"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER008",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER008/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "H"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER009",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER009/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "I"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER010",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER010/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "J"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER011",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER011/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "K"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER012",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER012/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "L"
+                  }
+                }
+              ],
+              "queryOptions": {},
+              "transformations": []
+            }
+          },
+          "description": "",
+          "id": 7,
+          "links": [],
+          "title": "Latest Reading per Meter",
+          "vizConfig": {
+            "group": "gauge",
+            "kind": "VizConfig",
+            "spec": {
+              "fieldConfig": {
+                "defaults": {
+                  "color": {
+                    "mode": "thresholds"
+                  },
+                  "decimals": 3,
+                  "max": 0.5,
+                  "min": 0,
+                  "thresholds": {
+                    "mode": "absolute",
+                    "steps": [
+                      {
+                        "color": "green",
+                        "value": null
+                      },
+                      {
+                        "color": "orange",
+                        "value": 0.35
+                      },
+                      {
+                        "color": "red",
+                        "value": 0.45
+                      }
+                    ]
+                  },
+                  "unit": "kwatth"
+                },
+                "overrides": []
+              },
+              "options": {
+                "minVizWidth": 120,
+                "reduceOptions": {
+                  "calcs": [
+                    "lastNotNull"
+                  ],
+                  "fields": "",
+                  "values": false
+                },
+                "showThresholdLabels": false,
+                "showThresholdMarkers": true
+              }
+            },
+            "version": "13.3.1"
+          }
+        }
+      },
+      "panel-8": {
+        "kind": "Panel",
+        "spec": {
+          "data": {
+            "kind": "QueryGroup",
+            "spec": {
+              "queries": [
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER001",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER001/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "A"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER002",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER002/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "B"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER003",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER003/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "C"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER004",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER004/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "D"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER005",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER005/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "E"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER006",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER006/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "F"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER007",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER007/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "G"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER008",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER008/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "H"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER009",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER009/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "I"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER010",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER010/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "J"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER011",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER011/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "K"
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "hidden": false,
+                    "query": {
+                      "datasource": {
+                        "name": "fg4kmcx4c7qwwc"
+                      },
+                      "group": "yesoreyeram-infinity-datasource",
+                      "kind": "DataQuery",
+                      "spec": {
+                        "columns": [
+                          {
+                            "selector": "timestamp",
+                            "text": "Time",
+                            "timestampFormat": "",
+                            "type": "timestamp"
+                          },
+                          {
+                            "selector": "kilowattHours",
+                            "text": "METER012",
+                            "type": "number"
+                          }
+                        ],
+                        "filters": [],
+                        "format": "timeseries",
+                        "global_query_id": "",
+                        "parser": "jq-backend",
+                        "root_selector": ".response",
+                        "source": "url",
+                        "type": "json",
+                        "url": "http://server:8080/api/v1/meters/METER012/readings",
+                        "url_options": {
+                          "data": "",
+                          "method": "GET"
+                        }
+                      },
+                      "version": "v0"
+                    },
+                    "refId": "L"
+                  }
+                }
+              ],
+              "queryOptions": {},
+              "transformations": []
+            }
+          },
+          "description": "",
+          "id": 8,
+          "links": [],
+          "title": "Reading Size Distribution (all meters)",
+          "vizConfig": {
+            "group": "histogram",
+            "kind": "VizConfig",
+            "spec": {
+              "fieldConfig": {
+                "defaults": {
+                  "color": {
+                    "mode": "palette-classic"
+                  },
+                  "custom": {
+                    "fillOpacity": 80
+                  },
+                  "unit": "kwatth"
+                },
+                "overrides": []
+              },
+              "options": {
+                "bucketCount": 15,
+                "combine": true,
+                "legend": {
+                  "calcs": [],
+                  "displayMode": "list",
+                  "placement": "bottom",
+                  "showLegend": true
+                }
+              }
+            },
+            "version": "13.3.1"
+          }
+        }
+      }
+    },
+    "layout": {
+      "kind": "GridLayout",
+      "spec": {
+        "items": [
+          {
+            "kind": "GridLayoutItem",
+            "spec": {
+              "element": {
+                "kind": "ElementReference",
+                "name": "panel-1"
+              },
+              "height": 10,
+              "width": 24,
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "kind": "GridLayoutItem",
+            "spec": {
+              "element": {
+                "kind": "ElementReference",
+                "name": "panel-2"
+              },
+              "height": 10,
+              "width": 12,
+              "x": 0,
+              "y": 10
+            }
+          },
+          {
+            "kind": "GridLayoutItem",
+            "spec": {
+              "element": {
+                "kind": "ElementReference",
+                "name": "panel-3"
+              },
+              "height": 10,
+              "width": 12,
+              "x": 12,
+              "y": 10
+            }
+          },
+          {
+            "kind": "GridLayoutItem",
+            "spec": {
+              "element": {
+                "kind": "ElementReference",
+                "name": "panel-4"
+              },
+              "height": 11,
+              "width": 24,
+              "x": 0,
+              "y": 20
+            }
+          },
+          {
+            "kind": "GridLayoutItem",
+            "spec": {
+              "element": {
+                "kind": "ElementReference",
+                "name": "panel-6"
+              },
+              "height": 9,
+              "width": 24,
+              "x": 0,
+              "y": 31
+            }
+          },
+          {
+            "kind": "GridLayoutItem",
+            "spec": {
+              "element": {
+                "kind": "ElementReference",
+                "name": "panel-7"
+              },
+              "height": 9,
+              "width": 24,
+              "x": 0,
+              "y": 40
+            }
+          },
+          {
+            "kind": "GridLayoutItem",
+            "spec": {
+              "element": {
+                "kind": "ElementReference",
+                "name": "panel-8"
+              },
+              "height": 8,
+              "width": 24,
+              "x": 0,
+              "y": 49
+            }
+          }
+        ]
+      }
+    },
+    "links": [],
+    "liveNow": false,
+    "preferences": {
+      "layout": {
+        "kind": "AutoGridLayout",
+        "spec": {
+          "columnWidthMode": "standard",
+          "items": [],
+          "maxColumnCount": 3,
+          "rowHeightMode": "standard"
+        }
+      }
+    },
+    "preload": false,
+    "tags": [],
+    "timeSettings": {
+      "autoRefresh": "",
+      "autoRefreshIntervals": [
+        "5s",
+        "10s",
+        "30s",
+        "1m",
+        "5m",
+        "15m",
+        "30m",
+        "1h",
+        "2h",
+        "1d"
+      ],
+      "fiscalYearStartMonth": 0,
+      "from": "now-30m",
+      "hideTimepicker": false,
+      "timezone": "browser",
+      "to": "now"
+    },
+    "title": "Smart Meter Comparison",
+    "variables": []
+  }
+}
