@@ -1133,7 +1133,8 @@
                   "sort": "none"
                 },
                 "xField": "Time",
-                "xTickLabelRotation": -45
+                "xTickLabelRotation": -45,
+                "xTickLabelSpacing": 100
               }
             },
             "version": "13.3.1"
