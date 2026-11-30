@@ -1,6 +1,6 @@
 # smart-meter-project
 
-Simulation of a smart meter system for recording and managing domestic electricity consumption.
+Simulation of a smart meter system for recording and managing domestic electricity consumption. This branch is for demonstrating the CI checks made during a pull request.
 
 ![CI](https://github.com/shu-smart-meter/smart-meter-project/actions/workflows/ci.yml/badge.svg)
 
